@@ -1,4 +1,4 @@
-# `2-pdf-original-first-page.lua`
+# PDF Original First Page
 
 Keeps page 1 (the cover page) of PDF and DjVu documents rendered in their original appearance even when **Clear background**, **Reflow**, **Contrast**, or **Page crop** are enabled for the rest of the book.
 
